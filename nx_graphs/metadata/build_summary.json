@@ -1,0 +1,101 @@
+{
+  "input_root": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data",
+  "output_dir": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/nx_graphs",
+  "window_minutes": 5,
+  "label_strategy": "hybrid",
+  "binetflow_files_found": 13,
+  "total_graphs_written": 1605,
+  "scenarios": [
+    {
+      "scenario_name": "CTU-Malware-Capture-Botnet-47",
+      "source_binetflow": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data/donbot/CTU-Malware-Capture-Botnet-47/capture20110816.binetflow",
+      "graphs_written": 27,
+      "total_nodes": 174560,
+      "total_edges": 188121
+    },
+    {
+      "scenario_name": "CTU-Malware-Capture-Botnet-49",
+      "source_binetflow": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data/murlo/CTU-Malware-Capture-Botnet-49/capture20110816-3.binetflow",
+      "graphs_written": 235,
+      "total_nodes": 1103683,
+      "total_edges": 1138266
+    },
+    {
+      "scenario_name": "CTU-Malware-Capture-Botnet-42",
+      "source_binetflow": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data/neris/CTU-Malware-Capture-Botnet-42/capture20110810.binetflow",
+      "graphs_written": 74,
+      "total_nodes": 1354524,
+      "total_edges": 1409695
+    },
+    {
+      "scenario_name": "CTU-Malware-Capture-Botnet-43",
+      "source_binetflow": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data/neris/CTU-Malware-Capture-Botnet-43/capture20110811.binetflow",
+      "graphs_written": 52,
+      "total_nodes": 866475,
+      "total_edges": 905811
+    },
+    {
+      "scenario_name": "CTU-Malware-Capture-Botnet-50",
+      "source_binetflow": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data/neris/CTU-Malware-Capture-Botnet-50/capture20110817.binetflow",
+      "graphs_written": 66,
+      "total_nodes": 805981,
+      "total_edges": 863438
+    },
+    {
+      "scenario_name": "CTU-Malware-Capture-Botnet-53",
+      "source_binetflow": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data/nsis/CTU-Malware-Capture-Botnet-53/capture20110819.binetflow",
+      "graphs_written": 20,
+      "total_nodes": 123324,
+      "total_edges": 135065
+    },
+    {
+      "scenario_name": "CTU-Malware-Capture-Botnet-44",
+      "source_binetflow": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data/rbot/CTU-Malware-Capture-Botnet-44/capture20110812.binetflow",
+      "graphs_written": 803,
+      "total_nodes": 1356371,
+      "total_edges": 1402164
+    },
+    {
+      "scenario_name": "CTU-Malware-Capture-Botnet-45",
+      "source_binetflow": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data/rbot/CTU-Malware-Capture-Botnet-45/capture20110815.binetflow",
+      "graphs_written": 53,
+      "total_nodes": 361922,
+      "total_edges": 399549
+    },
+    {
+      "scenario_name": "CTU-Malware-Capture-Botnet-51",
+      "source_binetflow": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data/rbot/CTU-Malware-Capture-Botnet-51/capture20110818.binetflow",
+      "graphs_written": 60,
+      "total_nodes": 417088,
+      "total_edges": 452976
+    },
+    {
+      "scenario_name": "CTU-Malware-Capture-Botnet-52",
+      "source_binetflow": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data/rbot/CTU-Malware-Capture-Botnet-52/capture20110818-2.binetflow",
+      "graphs_written": 5,
+      "total_nodes": 46613,
+      "total_edges": 50633
+    },
+    {
+      "scenario_name": "CTU-Malware-Capture-Botnet-48",
+      "source_binetflow": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data/sogou/CTU-Malware-Capture-Botnet-48/capture20110816-2.binetflow",
+      "graphs_written": 5,
+      "total_nodes": 43711,
+      "total_edges": 47462
+    },
+    {
+      "scenario_name": "CTU-Malware-Capture-Botnet-46",
+      "source_binetflow": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data/virut/CTU-Malware-Capture-Botnet-46/capture20110815-2.binetflow",
+      "graphs_written": 7,
+      "total_nodes": 48606,
+      "total_edges": 52273
+    },
+    {
+      "scenario_name": "CTU-Malware-Capture-Botnet-54",
+      "source_binetflow": "/home/g4m3rpri3st/CSCI651/finalProject/651-Final-Project/data/virut/CTU-Malware-Capture-Botnet-54/capture20110815-3.binetflow",
+      "graphs_written": 198,
+      "total_nodes": 843040,
+      "total_edges": 863516
+    }
+  ]
+}
